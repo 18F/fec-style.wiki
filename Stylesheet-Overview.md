@@ -1,12 +1,9 @@
 The betaFEC site uses `.scss` ([SASS](http://sass-lang.com/)) files for styleheets, located at `/scss/*`. 
 
-The base `styles.scss` file sets the main libraries and includes for the stylesheets. The [Bourbon](http://bourbon.io/) toolkit is used to make styling easier with `@include` and vendor prefixing, and it also leverages the [Bourbon Neat](http://neat.bourbon.io/) grid framework for layouts.
+The stylesheets utilize the [Bourbon](http://bourbon.io/) mixin library, the [Bourbon Neat](http://neat.bourbon.io/) grid framework, are organized into these folders:
 
-The stylesheets are also organized into these folders:
-
-* Components
-* Elements
-* Layout
+* Elements - basic html styling
+* Layout - 
 * Modules
 
 Documentation and examples can be found on the [fec-pattern-library](http://www.github.com/18F/fec-pattern-library) repo.
