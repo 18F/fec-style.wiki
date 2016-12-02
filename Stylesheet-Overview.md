@@ -1,6 +1,6 @@
 The betaFEC site uses `.scss` ([SASS](http://sass-lang.com/)) files for styleheets, located at `/scss/*`. 
 
-The stylesheets utilize the [Bourbon](http://bourbon.io/) mixin library, the [Bourbon Neat](http://neat.bourbon.io/) grid framework, are organized into these folders:
+The stylesheets utilize the [Bourbon](http://bourbon.io/) mixin library, the [Bourbon Neat](http://neat.bourbon.io/) grid framework, and are organized into these folders:
 
 * Elements - basic html styling
 * Layout - basic grid and background styles
