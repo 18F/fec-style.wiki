@@ -8,3 +8,9 @@ If you are getting errors trying to install dependencies (`npm install`), buildi
 6. Run `npm run watch`
 
 If you are on Linux, then update Node/NPM manually: https://docs.npmjs.com/getting-started/installing-node
+
+Check versions of node/npm:  
+`node -v`  
+`npm -v`
+
+Node v5.x+ and NPM v3.x+ should be supported.
